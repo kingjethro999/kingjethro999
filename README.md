@@ -2,16 +2,16 @@
 
 **Software Engineer · Bug Bounty Hunter · Systems & AI Builder · Athlete**
 
-I build developer tooling, autonomous AI agents, native utilities, and interactive 3D web systems, alongside offensive security and vulnerability hunting. Rather than sticking to comfortable boilerplate, I focus on systems thinking — building tools that eliminate friction for developers and securing digital infrastructure.
+I build developer tools, native utilities, AI agents and web apps, and I hunt bugs on bounty programmes. Most of these projects started as a friction I kept hitting myself, so I built a tool for it and maintain it in public. I also lecture React and React Native.
 
 ---
 
 ### What I'm Actively Building
 
-- **[Automator](https://github.com/kingjethro999/automator)** — A watched-mode AI computer operator featuring an observed UI execution timeline, AI cursor overlay, and desktop/OS automation skills.
-- **[Zyrk](https://github.com/kingjethro999/zyrk)** — A storage-efficient Node package manager built around a global content-addressable store and symlink/hardlink resolution.
-- **[Prompt Dock](https://github.com/kingjethro999/promptdock)** — Local-first AI prompt engineering workspace with structured shape-contracts, live previews, and multi-provider fallback chains.
-- **Bug Bounty & Security Research** — Web application vulnerabilities, exploit feasibility verification, and secure execution boundaries for autonomous agents.
+- **[Darling](https://github.com/kingjethro999/darling)**: a native Linux desktop assistant with a HUD, on-device wake word and spoken replies. It controls apps, windows, media and system settings, and checks the result before claiming anything worked. Tauri 2, a Rust core and a TypeScript HUD.
+- **[Prompt Dock](https://github.com/kingjethro999/promptdock)**: a prompt library and workspace with reusable prompts, live previews and fallback between NVIDIA and Groq when a provider is slow or out of quota. User API keys stay isolated per user.
+- **[Moxie Learn](https://github.com/kingjethro999/moxielearn)**: a study and research notebook for students and independent learners, paired with the Moxie open-weight models I fine-tuned. Moxie 0.2 picked up 260 downloads a month on Hugging Face.
+- **Bug bounty and security research**: I hunt on HackerOne and Bugcrowd. Two Critical findings at Mercado Libre, plus accepted findings at PayPal, Supabase and Arc.io.
 
 ---
 
@@ -19,14 +19,11 @@ I build developer tooling, autonomous AI agents, native utilities, and interacti
 
 | Project | Focus | Description |
 | :--- | :--- | :--- |
-| **[Automator](https://github.com/kingjethro999/automator)** | AI & OS Automation | Watched-mode computer use operator with live UI event streams and AI cursor control. |
-| **[Zyrk](https://github.com/kingjethro999/zyrk)** | Systems & Tooling | Fast, deduplicated package manager for Node.js projects to eradicate disk bloat. |
-| **[Prompt Dock](https://github.com/kingjethro999/promptdock)** | AI & Dev Tools | Local-first AI prompt workspace with reusable templates, live previews, and multi-provider fallback. |
-| **[D.A.R.K](https://github.com/kingjethro999/D.A.R.K)** | Android / Kotlin | Developers' Adaptive Responsive Kernel: a minimalist, OLED-black launcher with an embedded Linux terminal. |
-| **[3d-viewre](https://github.com/kingjethro999/3d-viewre)** | 3D Graphics / Web | High-performance in-browser 3D model viewer and topology inspector (GLB, OBJ, STL, PLY, FBX) with 100% private client-side rendering. |
-| **[GOO](https://github.com/kingjethro999/goo)** | AI / Systems (Go) | Terminal-first agentic coding assistant with MCP integration, parallel sub-agents, and 3-tier safety gating. |
-| **[Accel_Sim](https://github.com/kingjethro999/Accel_Sim)** | ML Systems (Python) | CPU-based estimator predicting latency and memory footprint of Transformer workloads on GPUs/TPUs. |
-| **[Figma MCP](https://github.com/kingjethro999/figma-mcp)** | Dev Tools / MCP | Model Context Protocol bridge turning Figma designs directly into component code inside agentic IDEs. |
+| **[Zelthia](https://github.com/kingjethro999/zelthia)** | Health / Web | Pharmacy and clinic inventory, public stock lookup and pack verification against registers such as NAFDAC, plus a patient health chat. Built Nigeria-first and live at zelthia.vercel.app. |
+| **[Prompt Dock](https://github.com/kingjethro999/promptdock)** | AI & Dev Tools | Prompt library and workspace with reusable prompts, live previews and multi-provider fallback between NVIDIA and Groq. User API keys stay isolated per user, and the token limits are validated before a request goes out. Live at thepromptdock.vercel.app. |
+| **[Darling](https://github.com/kingjethro999/darling)** | Desktop / Rust | Native Linux desktop assistant with a HUD, on-device wake word and spoken replies. It controls apps, windows, media and system settings, and verifies each action before reporting success. Built with Tauri 2, Rust and TypeScript. |
+| **[Moxie Learn](https://github.com/kingjethro999/moxielearn)** | AI / Education | Web notebook for students and researchers working with public datasets, paired with the Moxie open-weight models. Moxie 0.2 has had 260 downloads a month on Hugging Face. |
+| **[HauntView](https://github.com/kingjethro999/hauntview)** | Security / Testing | Website audit engine that runs a site under 36 conditions, including mobile layout, JavaScript off, images blocked, offline and dark mode contrast. It only flags defects it can prove, and ships as a CLI and an MCP server with SARIF output for CI. |
 
 ---
 
@@ -45,6 +42,7 @@ I build developer tooling, autonomous AI agents, native utilities, and interacti
       <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&color=000000" alt="Linux" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&color=000000" alt="Python" />
       <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&color=000000" alt="Go" />
+      <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Rust" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&color=000000" alt="TypeScript" />
       <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&color=000000" alt="JavaScript" />
       <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&color=000000" alt="C++" />
